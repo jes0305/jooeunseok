@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beastrium | 주은석</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/quiple/galmuri/dist/galmuri.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="../works/style.css">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+<div class="page">
+  <nav class="back"><a href="../index.html#projects">&larr; 포트폴리오로 돌아가기</a></nav>
+  <article class="doc">
+<h1>Beastrium</h1>
+<p class="lead">팀으로 만든 탑뷰 로그라이크 액션 게임입니다. 캐릭터, 몬스터, 보스, NPC, 무기의 도트 디자인과 애니메이션을 맡았습니다.</p>
+
+<dl class="info">
+  <dt>기간</dt><dd>2026.03 ~ 2026.06</dd>
+  <dt>구분</dt><dd>팀 프로젝트</dd>
+  <dt>역할</dt><dd>디자인 담당</dd>
+  <dt>도구</dt><dd>Aseprite, Pixel Studio, Unity</dd>
+</dl>
+
+<h2>맡은 일</h2>
+<ul>
+<li>캐릭터 6종 디자인 제작</li>
+<li>첫 번째 중간 보스 디자인 전체 제작</li>
+<li>플레이어와 쥐 몬스터의 상태별 애니메이션 제작</li>
+<li>맵, UI 디자인 제작</li>
+<li>동작·방향별 폴더 구조를 정해 개발 파트에 전달 (캐릭터 애니메이션 구조 설계)</li>
+</ul>
+
+<h2>리소스 규격</h2>
+<div class="tbl"><table>
+<thead><tr><th>대상</th><th>크기</th><th>색 수</th><th>동작 · 프레임</th></tr></thead>
+<tbody>
+<tr><td>플레이어 (고양이)</td><td>약 22px</td><td>17~22색</td><td>idle 6 · move 5 · hit 5 · death 1</td></tr>
+<tr><td>쥐 몬스터</td><td>24px</td><td>12~17색</td><td>idle 5 · move 5 · attack 6 · hit 1 · death 5</td></tr>
+<tr><td>개 몬스터</td><td>24px</td><td>21색</td><td>기본 디자인 (좌·우)</td></tr>
+<tr><td>1차 중간 보스 (박사)</td><td>약 32px (60px 캔버스)</td><td>29~59색</td><td>idle · move · laser · potion 2종 · death, 각 7프레임</td></tr>
+<tr><td>쥐 보스</td><td>96px (기본)</td><td>21~25색</td><td>idle 6 · move 3 · attack 3 · laser 6 · roar 6 · 2페이즈 idle 6 · attack 3</td></tr>
+<tr><td>NPC 부엉이 · 여우 상인</td><td>약 30px</td><td>38~47색 · 31~39색</td><td>idle 7 · idle 7</td></tr>
+<tr><td>롱소드</td><td>24px</td><td>16색</td><td>휘두르기 3 · 특수 이펙트 3</td></tr>
+</tbody>
+</table></div>
+
+<h2>기본 디자인</h2>
+<div class="gal three">
+  <figure><div class="stage"><img src="img/bs_player_front.png" alt="플레이어 정면"></div><figcaption><b>플레이어 정면</b>고양이 캐릭터</figcaption></figure>
+  <figure><div class="stage"><img src="img/bs_dog.png" alt="개 몬스터"></div><figcaption><b>개 몬스터</b>24px · 21색</figcaption></figure>
+  <figure><div class="stage"><img src="img/bs_mouseboss.png" alt="쥐 보스 기본 디자인"></div><figcaption><b>쥐 보스</b>동작 작업 전 도트 원안</figcaption></figure>
+</div>
+
+<h2>플레이어 · 쥐 몬스터</h2>
+<div class="gal">
+  <figure><div class="stage"><img src="img/player_idle.gif" alt="플레이어 idle"></div><figcaption><b>플레이어 idle · 6프레임</b>몸의 작은 상하 움직임으로 대기 상태 표현</figcaption></figure>
+  <figure><div class="stage"><img src="img/player_move.gif" alt="플레이어 move"></div><figcaption><b>플레이어 move · 5프레임</b>걷기 한 주기</figcaption></figure>
+  <figure><div class="stage"><img src="img/player_hit.gif" alt="플레이어 hit"></div><figcaption><b>플레이어 hit · 5프레임</b>흰 실루엣 깜빡임으로 피격을 바로 알아보게 함</figcaption></figure>
+  <figure><div class="stage"><img src="img/mouse_idle.gif" alt="쥐 idle"></div><figcaption><b>쥐 idle · 5프레임</b>등의 녹색을 포인트 색으로 사용</figcaption></figure>
+  <figure><div class="stage"><img src="img/mouse_move.gif" alt="쥐 move"></div><figcaption><b>쥐 move · 5프레임</b>13색으로 줄여 작은 화면에서도 실루엣 유지</figcaption></figure>
+  <figure><div class="stage"><img src="img/mouse_attack.gif" alt="쥐 attack"></div><figcaption><b>쥐 attack · 6프레임</b>예비 동작, 돌진, 복귀. 돌진 프레임에 속도선</figcaption></figure>
+  <figure><div class="stage"><img src="img/mouse_death.gif" alt="쥐 death"></div><figcaption><b>쥐 death · 5프레임</b>쓰러진 뒤 색을 빼 사라지는 흐름</figcaption></figure>
+</div>
+
+<h2>1차 중간 보스 · 박사</h2>
+<p>물약과 레이저 장치를 쓰는 박사 보스입니다. 7주차 마일스톤에서 기획 파트의 패턴 기획에 맞춰 디자인 전체를 만들었습니다. 녹색 고글과 보라색 물약이 모든 동작에서 눈에 띄도록 했습니다.</p>
+<div class="gal">
+  <figure><div class="stage"><img src="img/boss1_idle.gif" alt="박사 idle"></div><figcaption><b>idle · 7프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/boss1_move.gif" alt="박사 move"></div><figcaption><b>move · 7프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/boss1_laser.gif" alt="박사 laser"></div><figcaption><b>laser control · 7프레임</b>레이저 패턴</figcaption></figure>
+  <figure><div class="stage"><img src="img/boss1_potion1.gif" alt="박사 potion 1"></div><figcaption><b>potion 1 · 7프레임</b>물약 패턴 1</figcaption></figure>
+  <figure><div class="stage"><img src="img/boss1_potion2.gif" alt="박사 potion 2"></div><figcaption><b>potion 2 · 7프레임</b>물약 패턴 2</figcaption></figure>
+  <figure><div class="stage"><img src="img/boss1_death.gif" alt="박사 death"></div><figcaption><b>death · 7프레임</b>쓰러지며 물약이 굴러 나감</figcaption></figure>
+</div>
+
+<h2>쥐 보스</h2>
+<p>쥐 몬스터의 상위 보스입니다. 1페이즈는 회색 갈기, 2페이즈는 붉은 갈기로 바꿔 페이즈 전환을 색으로 바로 알 수 있게 했습니다. 공격과 이동은 3프레임으로 줄이고 속도선과 먼지로 빠르기를 표현했습니다.</p>
+<div class="gal">
+  <figure><div class="stage"><img src="img/rat_idle.gif" alt="쥐 보스 idle"></div><figcaption><b>1페이즈 idle · 6프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/rat_move.gif" alt="쥐 보스 move"></div><figcaption><b>1페이즈 move · 3프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/rat_attack.gif" alt="쥐 보스 attack"></div><figcaption><b>1페이즈 attack · 3프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/rat_laser.gif" alt="쥐 보스 laser"></div><figcaption><b>laser 패턴 · 6프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/rat_roar.gif" alt="쥐 보스 roar"></div><figcaption><b>roar 패턴 · 6프레임</b></figcaption></figure>
+  <figure><div class="stage"><img src="img/rat2_idle.gif" alt="쥐 보스 2페이즈 idle"></div><figcaption><b>2페이즈 idle · 6프레임</b>붉은 갈기</figcaption></figure>
+  <figure><div class="stage"><img src="img/rat2_attack.gif" alt="쥐 보스 2페이즈 attack"></div><figcaption><b>2페이즈 attack · 3프레임</b></figcaption></figure>
+</div>
+
+<h2>NPC · 무기</h2>
+<div class="gal">
+  <figure><div class="stage"><img src="img/owl_idle.gif" alt="부엉이 NPC"></div><figcaption><b>부엉이 NPC idle · 7프레임</b>작은 움직임으로 대기 상태 표현</figcaption></figure>
+  <figure><div class="stage"><img src="img/merchant_idle.gif" alt="여우 상인"></div><figcaption><b>여우 상인 idle · 7프레임</b>상점 NPC 대기 동작</figcaption></figure>
+  <figure><div class="stage"><img src="img/sword_swing.gif" alt="롱소드"></div><figcaption><b>롱소드 휘두르기 · 3프레임</b>플레이어와 분리된 무기 스프라이트</figcaption></figure>
+</div>
+
+<h2>Unity 적용</h2>
+<h3>개발 파트와 정한 것</h3>
+<ul>
+<li>피격은 무적 판정 없이, 애니메이션을 잇지 않고 피격 프레임 1장을 바로 출력</li>
+<li>사망 모션 일부가 Unity에서 한 객체로 인식되지 않아, 끊어진 픽셀을 이어 다시 그림</li>
+<li>무기는 캐릭터와 분리해 좌우 모션과 특수 이펙트를 따로 둠</li>
+</ul>
+<h3>전달한 폴더 구조</h3>
+<p>동작과 방향별로 폴더를 나눠, Unity에 넣을 때 필요한 프레임을 바로 찾을 수 있게 했습니다.</p>
+<pre><code>character/
+├─ player/         idle_motion/{idle_left, idle_right}
+│                  move_motion/{left_move, right_move}
+│                  hit_motion/{hit_left, hit_right}, death/
+├─ monster/mouse/  idle · move · attack · hit · death (좌·우)
+├─ monster/bosses/main boss/
+│                  idle · left/right move · laser control
+│                  potion/{potion1, potion2} · death
+└─ npc/owl idle
+weapon/rongsword/  left_motion · right_motion · special_motion</code></pre>
+
+<h2>배운 점</h2>
+<p>24px 안에서는 디테일보다 실루엣과 색이 먼저 읽힌다는 것을 배웠습니다. 쥐 몬스터는 12~17색으로 줄여 작은 화면에서도 모양이 뭉개지지 않게 했습니다.</p>  </article>
+  <nav class="back bottom"><a href="../index.html#projects">&larr; 포트폴리오로 돌아가기</a></nav>
+</div>
+</body>
+</html>

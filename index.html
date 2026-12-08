@@ -220,12 +220,13 @@
   .works .no{ font-family:Galmuri11, monospace; color:var(--muted); font-size:15px; padding-top:2px; }
   .works .cat{ color:#fff; font-weight:600; }
   .works .note{ margin:4px 0 0; font-size:14px; color:var(--muted); }
-  .works .go{
+  .what h3 .go{ font-size:14px; font-weight:400; }
+  .works .go, .what h3 .go{
     font-family:Galmuri11, monospace; font-size:14px; color:var(--lamp);
     text-decoration:none; margin-left:6px; white-space:nowrap;
   }
-  .works .go:hover{ text-decoration:underline; }
-  .works .go:focus-visible{ outline:2px solid var(--lamp); outline-offset:3px; }
+  .works .go:hover, .what h3 .go:hover{ text-decoration:underline; }
+  .what h3 .go:focus-visible, .works .go:focus-visible{ outline:2px solid var(--lamp); outline-offset:3px; }
   .works .sub-list{ margin-top:8px; }
   .works .sub-list li{ margin-bottom:6px; }
   .works .sub-list li::before{ background:var(--moss); }
@@ -293,14 +294,46 @@
       </div>
     </section>
 
-    <section>
+    <section id="projects">
       <h2>프로젝트 경험</h2>
       <div class="rule"></div>
 
       <div class="entry">
+        <div class="when">2026.09 ~ 진행 중</div>
+        <div class="what">
+          <h3>새벽 찻집 <a class="go" href="projects/saebyeok.html">[링크]</a></h3>
+          <dl>
+            <dt>구분</dt>
+            <dd>개인 프로젝트 (웹 픽셀 경영 게임)</dd>
+
+            <dt>역할</dt>
+            <dd>기획, 시나리오, 구현, 아트 편집</dd>
+
+            <dt>사용 기술</dt>
+            <dd>
+              <div class="tags">
+                <span class="tag">javascript</span>
+                <span class="tag">html/css</span>
+                <span class="tag">webaudio</span>
+              </div>
+            </dd>
+
+            <dt>한 일 &amp; 성과</dt>
+            <dd>
+              <ul>
+                <li>21일 시즌, 손님 16명의 5단계 이야기, 약속의 밤 12편 기획·구현</li>
+                <li>64색 팔레트·등신 기준을 정해 손님 캐릭터 화풍 통일</li>
+                <li>전공 수업 체험판 평가 13개 작품 중 2위</li>
+              </ul>
+            </dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="entry">
         <div class="when">2026.06 ~ 현재</div>
         <div class="what">
-          <h3>경계의 잔향</h3>
+          <h3>경계의 잔향 <a class="go" href="projects/jjanhyang.html">[링크]</a></h3>
           <dl>
             <dt>역할</dt>
             <dd>1인 전체 개발</dd>
@@ -333,7 +366,7 @@
       <div class="entry">
         <div class="when">2026.03 ~ 2026.06</div>
         <div class="what">
-          <h3>beastrium</h3>
+          <h3>beastrium <a class="go" href="projects/beastrium.html">[링크]</a></h3>
           <dl>
             <dt>구분</dt>
             <dd>기능 개발</dd>

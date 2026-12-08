@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>새벽 찻집 | 주은석</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/quiple/galmuri/dist/galmuri.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="../works/style.css">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+<div class="page">
+  <nav class="back"><a href="../index.html#projects">&larr; 포트폴리오로 돌아가기</a></nav>
+  <article class="doc">
+<h1>새벽 찻집</h1>
+<p class="lead">회사를 그만둔 주인공이 외할머니의 '새벽 찻집'을 물려받습니다. 자정에 문을 열어 새벽 6시까지, 잠 못 드는 손님들에게 차를 내고 이야기를 듣는 웹 픽셀 찻집 경영 게임입니다.</p>
+
+<dl class="info">
+  <dt>기간</dt><dd>2026.09 ~ 진행 중</dd>
+  <dt>구분</dt><dd>개인 프로젝트</dd>
+  <dt>역할</dt><dd>기획, 시나리오, 구현, 아트 편집</dd>
+  <dt>기술</dt><dd>HTML, CSS, JavaScript, WebAudio</dd>
+  <dt>제목</dt><dd>불을 켜 두었으니까 (가게 이름이 새벽 찻집)</dd>
+</dl>
+
+<figure class="shot"><img src="img/sb_dawn_game.png" alt="새벽 찻집 메인 화면"><figcaption>메인 화면. 가게 장면, 대화창, 전화, 오른쪽 메뉴</figcaption></figure>
+
+<h2>하루의 흐름</h2>
+<div class="tbl"><table>
+<thead><tr><th>단계</th><th>하는 일</th></tr></thead>
+<tbody>
+<tr><td>준비 (밤 10시)</td><td>할머니 전화, 손님이 보낸 엽서와 편지 확인. 상점에서 재료와 소품을 사고, 가게를 꾸미고, 할머니의 쪽지(오늘 해 볼 일) 확인</td></tr>
+<tr><td>영업 (자정 ~ 새벽 6시)</td><td>손님이 차 이름이나 사연으로 주문. 재료를 담고 우려서 내기. 앉은 손님에게 말 걸기, 한 잔 더 따르기, 빈 잔 닦기, 고양이 보리 쓰다듬기</td></tr>
+<tr><td>결산</td><td>번 돈과 쪽지 달성 확인, 라디오 일기예보, 내일을 기다리게 하는 한마디</td></tr>
+</tbody>
+</table></div>
+<p>손님이 몰리는 때(자정~1시, 첫차 무렵 4시~5시 반)와 뜸한 때(2시 반~4시)를 나눠 하루 안에 리듬이 생기게 했습니다.</p>
+
+<figure class="shot smooth"><img src="img/sb_screens.png" alt="차 만들기, 레시피북, 손님 기록, 꾸미기 화면"><figcaption>차 만들기, 레시피북, 손님 기록, 꾸미기 창</figcaption></figure>
+
+<h2>시즌과 이야기</h2>
+<ul>
+<li><b>첫 겨울 21일.</b> 12월 1일에 시작해 동짓날(12월 21일) 밤에 끝납니다.</li>
+<li><b>손님 16명, 호감도 5단계.</b> 맞는 차를 낼수록 ♥가 오르고, ♥가 오를 때마다 손님이 이야기를 하나씩 들려줍니다.</li>
+<li><b>약속의 밤 12편.</b> 마지막 이야기까지 들은 손님과 며칠 뒤 밤에 따로 만나는 이벤트입니다.</li>
+<li><b>피날레.</b> 동짓날 밤에 할머니가 처음 가게에 오고, 엔딩이 나옵니다.</li>
+<li><b>두 번째 겨울.</b> 엔딩 뒤에도 영업을 이어 가며 못 본 이야기를 볼 수 있습니다.</li>
+</ul>
+<p>그 밖에 날씨, 손님끼리의 합석 대화, 두고 간 물건 돌려주기, 할머니의 레시피 공책, 우체통 편지가 하루하루를 채웁니다.</p>
+
+<h3>손님</h3>
+<figure class="shot"><img src="img/sb_lineup.png" alt="할머니와 손님들"><figcaption>할머니와 손님들</figcaption></figure>
+<div class="tbl"><table>
+<thead><tr><th>손님</th><th>한 줄 소개</th><th>약속의 밤</th></tr></thead>
+<tbody>
+<tr><td>유리</td><td>책 읽는 출판사 교정자</td><td>두 권의 책</td></tr>
+<tr><td>도하</td><td>야근하는 광고 회사 과장</td><td>사진관 첫 손님</td></tr>
+<tr><td>민재</td><td>새벽에 뛰는 체육학과 학생</td><td>결승선 30미터 앞</td></tr>
+<tr><td>소라</td><td>밤하늘만 그리는 화가</td><td>집으로 돌아온 그림</td></tr>
+<tr><td>세아</td><td>야간 간호사</td><td>할멈의 차</td></tr>
+<tr><td>태오</td><td>지하도에서 노래하는 음악가</td><td>형에게 부르는 노래</td></tr>
+<tr><td>복남</td><td>은퇴한 야간 화물 열차 기관사</td><td>할멈의 차</td></tr>
+<tr><td>지우</td><td>의전원 준비반 1학년</td><td>문턱의 숲</td></tr>
+<tr><td>미소</td><td>옆 골목 제과점 제빵사</td><td>새벽 세트</td></tr>
+<tr><td>우진</td><td>야간 배달 라이더</td><td>새벽 세트</td></tr>
+<tr><td>은숙</td><td>10년째 책을 못 낸 소설가</td><td>두 권의 책</td></tr>
+<tr><td>시온</td><td>복남의 손자, 천문 소년</td><td>아직 오고 있는 빛</td></tr>
+<tr><td>한결</td><td>142번 첫차 버스 기사</td><td>142번의 마지막 운행</td></tr>
+<tr><td>나래</td><td>심야 라디오 DJ</td><td>새벽 두 시의 우체통, 마지막 회</td></tr>
+<tr><td>다은</td><td>꽃 도매상 플로리스트</td><td>찻집 옆옆집</td></tr>
+<tr><td>하루</td><td>금빛 머리의 손님</td><td>피날레</td></tr>
+</tbody>
+</table></div>
+
+<h2>아트 작업</h2>
+<p>캐릭터 원본은 PixelLab으로 만들고, 화풍 기준을 정해 직접 고친 뒤 게임에 넣었습니다. 가게 UI와 찻주전자는 직접 그렸습니다.</p>
+<ul>
+<li><b>화풍 기준.</b> 배경 색감에서 64색 팔레트를 뽑고, 갈색 외곽선, 2~3단 음영, 4.5~6등신 기준을 정해 손님 전원을 그 기준에 맞춤</li>
+<li><b>통일 작업.</b> 방향마다 다른 사람처럼 보이는 캐릭터는 다시 만들고, 뒷모습만 옷 색이 다른 프레임은 색을 옮겨 고침</li>
+<li><b>얼굴 수정.</b> 앉은 자세에서 눈이 뭉개진 프레임을 고침</li>
+<li><b>적용 범위.</b> 할머니와 손님들의 회전·걷기·앉기 프레임, 고양이 4동작, 소품과 아이콘</li>
+</ul>
+<figure class="shot" style="max-width:420px"><img src="img/sb_doha_fix.png" alt="앉은 자세 얼굴 수정 전후"><figcaption>앉은 자세 얼굴 수정. 왼쪽 수정 전, 오른쪽 수정 후</figcaption></figure>
+
+<h3>픽셀 아트 규칙</h3>
+<ul>
+<li>정수 배율로만 그림. 가게 장면은 원본 1칸을 화면 2px로</li>
+<li>원근에 따라 크기를 바꾸지 않음. 손님은 어느 깊이에 서 있어도 배경과 같은 배율</li>
+<li>늘리면 번지는 효과는 쓰지 않음. 숨쉬기 효과를 넣었다가 도트가 번져서 뺌</li>
+<li>움직임은 단계로 끊어서. 문 열림 4단계, OPEN 팻말 뒤집기 8단계</li>
+<li>걸어 다니는 손님의 위치도 배경 픽셀 격자에 맞춤</li>
+</ul>
+
+<h2>구현</h2>
+<div class="tbl"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>실행 환경</td><td>브라우저 하나. 서버, 빌드 도구, 프레임워크 없이 바닐라 JavaScript</td></tr>
+<tr><td>화면</td><td>1280×720 고정 무대를 창 크기에 맞춰 통째로 확대·축소</td></tr>
+<tr><td>장면</td><td>배경 원본 512×256을 정확히 2배로. 손님, 가구, 소품이 모두 같은 배율</td></tr>
+<tr><td>저장</td><td>localStorage. 저장 구조가 바뀌어도 예전 저장을 읽을 수 있게 유지</td></tr>
+<tr><td>소리</td><td>WebAudio. 녹음 곡을 못 불러오면 코드로 연주</td></tr>
+<tr><td>글꼴</td><td>픽셀 글꼴(갈무리, 물마루)이 정수배로만 찍히도록 크기를 다시 고름</td></tr>
+<tr><td>배포</td><td>파일 하나로 묶은 HTML, 휴대폰 체험판 따로 제공</td></tr>
+</tbody>
+</table></div>
+
+<h2>진행 상황</h2>
+<ul>
+<li>21일 시즌, 피날레, 엔딩, 두 번째 겨울까지 끝까지 플레이 가능</li>
+<li>전공 수업 체험판 평가에서 13개 작품 중 2위</li>
+<li>지인 휴대폰 체험 뒤 받은 의견(글씨 크기, 턴테이블 곡 바꿀 때의 소리)을 반영해 고침</li>
+<li>2027년 2~3월 출시를 목표로 영어 번역 준비 중</li>
+</ul>
+  </article>
+  <nav class="back bottom"><a href="../index.html#projects">&larr; 포트폴리오로 돌아가기</a></nav>
+</div>
+</body>
+</html>
