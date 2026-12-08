@@ -63,3 +63,38 @@ a{ color:var(--lamp); }
   body{ padding:0 16px 72px; font-size:15.5px; }
   .doc table{ font-size:13.5px; }
 }
+
+/* 요약 · 카드 레이아웃 */
+.info{
+  display:grid; grid-template-columns:96px 1fr; gap:8px 16px;
+  margin:0 0 20px; padding:16px 18px;
+  background:var(--panel); border:1px solid var(--line); font-size:15px;
+}
+.info dt{ color:var(--moss); font-family:Galmuri11, sans-serif; font-size:13px; padding-top:3px; }
+.info dd{ margin:0; }
+.kw{ display:inline-block; font-size:13px; padding:1px 8px; margin:2px 4px 2px 0; border:1px solid var(--line); border-radius:2px; color:var(--ink); }
+.kw.sub{ color:var(--muted); }
+.cards{ display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; margin:0 0 18px; }
+.cards.three{ grid-template-columns:repeat(3, 1fr); }
+.card{ background:var(--panel); border:1px solid var(--line); padding:14px 16px; font-size:14.5px; }
+.card h4, .card h3{ margin:0 0 8px; font-size:15px; color:var(--lamp); font-family:Galmuri11, sans-serif; font-weight:400; }
+.card p{ margin:0 0 6px; }
+.card ul, .card ol{ margin:0; padding-left:18px; }
+.card li{ margin-bottom:2px; }
+.card .step{ display:block; font-family:Galmuri11, sans-serif; font-size:12px; color:var(--muted); margin-bottom:2px; }
+.toc{ background:var(--panel); border:1px solid var(--line); padding:14px 18px; margin:0 0 8px; }
+.toc b{ display:block; font-family:Galmuri11, sans-serif; font-weight:400; color:var(--moss); font-size:14px; margin-bottom:6px; }
+.toc ol{ columns:2; column-gap:24px; margin:0; padding-left:22px; font-size:14px; }
+.toc a{ color:var(--ink); text-decoration:none; }
+.toc a:hover{ color:var(--lamp); }
+.divider{ margin:48px 0 0; padding-top:10px; border-top:2px solid var(--line); color:var(--muted); font-size:13px; font-family:Galmuri11, sans-serif; }
+.doc h2[id]{ scroll-margin-top:16px; }
+.chap{ margin:0 0 12px; }
+.chap b{ display:block; color:#fff; font-size:14px; margin-bottom:2px; }
+.chap ul{ margin:0; padding-left:18px; font-size:13.5px; color:var(--ink); }
+.chap li{ margin-bottom:1px; }
+@media (max-width:620px){
+  .cards, .cards.three{ grid-template-columns:1fr; }
+  .toc ol{ columns:1; }
+  .info{ grid-template-columns:72px 1fr; }
+}
