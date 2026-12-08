@@ -1,6 +1,7 @@
 {
-  "cleanUrls": true,
   "redirects": [
-    { "source": "/assignments", "destination": "/hw", "permanent": true }
+    { "source": "/hw", "destination": "/hw.html", "permanent": true },
+    { "source": "/assignments", "destination": "/hw.html", "permanent": true },
+    { "source": "/assignments.html", "destination": "/hw.html", "permanent": true }
   ]
 }
