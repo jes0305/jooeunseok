@@ -208,6 +208,28 @@
   .what > ul{ margin-top: 18px; }
   dd > ul li::before{ background: var(--moss); }
 
+  /* ── 과제 목록 ─────────────────────────── */
+  ol.works{ list-style:none; margin:0; padding:0; }
+  ol.works > li{
+    display:grid; grid-template-columns:32px 1fr; gap:0 8px;
+    padding:20px 0; margin:0; border-bottom:1px solid var(--line);
+    padding-left:0;
+  }
+  ol.works > li:last-child{ border-bottom:0; }
+  ol.works > li::before{ display:none; }
+  .works .no{ font-family:Galmuri11, monospace; color:var(--muted); font-size:15px; padding-top:2px; }
+  .works .cat{ color:#fff; font-weight:600; }
+  .works .note{ margin:4px 0 0; font-size:14px; color:var(--muted); }
+  .works .go{
+    font-family:Galmuri11, monospace; font-size:14px; color:var(--lamp);
+    text-decoration:none; margin-left:6px; white-space:nowrap;
+  }
+  .works .go:hover{ text-decoration:underline; }
+  .works .go:focus-visible{ outline:2px solid var(--lamp); outline-offset:3px; }
+  .works .sub-list{ margin-top:8px; }
+  .works .sub-list li{ margin-bottom:6px; }
+  .works .sub-list li::before{ background:var(--moss); }
+
   /* ── 모바일 ───────────────────────────── */
   @media (max-width: 620px){
     body{ font-size: 16px; padding: 0 20px 88px; }
@@ -341,59 +363,66 @@
       </div>
     </section>
 
-    <section>
-      <h2>게임 분석</h2>
+    <section id="works">
+      <h2>포트폴리오 과제</h2>
       <div class="rule"></div>
 
-      <div class="entry">
-        <div class="when">2026.10</div>
-        <div class="what">
-          <h3>트릭컬 리바이브 <span class="sub">재미요소 분석</span></h3>
-          <dl>
-            <dt>구분</dt>
-            <dd>게임 플레이 후 재미요소 분석</dd>
-
-            <dt>플레이</dt>
-            <dd>교주 레벨 43까지 플레이</dd>
-
-            <dt>게임 정보</dt>
-            <dd>
-              <div class="tags">
-                <span class="tag">에피드게임즈</span>
-                <span class="tag">수집형 RPG</span>
-                <span class="tag">모바일</span>
-                <span class="tag">자동 전투</span>
-              </div>
-            </dd>
-
-            <dt>결론</dt>
-            <dd>
-              <ul>
-                <li>모은 캐릭터와 상호작용하며 애정이 생기고, 그 애정이 다시 수집으로 이어지는 순환이 재미의 핵심</li>
-                <li>전투가 자동이라 조작 부담이 없어, 플레이 시간을 캐릭터를 보고 교감하는 데 쓰게 됨</li>
-              </ul>
-            </dd>
-
-            <dt>캐릭터 수집</dt>
-            <dd>
-              <ul>
-                <li>100명이 넘는 사도를 2등신 '볼따구' 그림체로 통일해 모을수록 화면이 풍성해짐</li>
-                <li>2주마다 신규 캐릭터와 풀더빙 스토리가 공개되어 수집 목표가 끊기지 않음</li>
-                <li>천장 제도와 주년마다 주는 대량 뽑기(3주년 600회 이상)로 수집 부담이 낮음</li>
-              </ul>
-            </dd>
-
-            <dt>상호작용</dt>
-            <dd>
-              <ul>
-                <li>볼 당기기, 쓰다듬기 등 캐릭터를 직접 만지는 상호작용이 게임의 대표 특징</li>
-                <li>전편 한국어 풀더빙과 캐릭터당 20종 이상의 모션으로 반응이 풍부함</li>
-                <li>스토리에서 사도끼리 엮이는 관계가 다른 캐릭터에 대한 궁금증으로 이어짐</li>
-              </ul>
-            </dd>
-          </dl>
-        </div>
-      </div>
+      <ol class="works">
+        <li>
+          <span class="no">1)</span>
+          <div>
+            <span class="cat">[공부]</span> 공부 기록 <a class="go" href="works/study.html">[링크]</a>
+            <p class="note">맛있는 디자인 포토샵&amp;일러스트레이터 CC 2026 목차 정리와 공부 계획</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">2)</span>
+          <div>
+            <span class="cat">[이벤트 기획]</span> 이벤트 만들기 <a class="go" href="works/event.html">[링크]</a>
+            <p class="note">트렌드 코리아 2026 기반 마비노기 모바일 「오늘의 에린 한 조각」</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">3)</span>
+          <div>
+            <span class="cat">[게임 플레이]</span> 게임 플레이 이력 <a class="go" href="works/play.html">[링크]</a>
+            <p class="note">매출 상위권 5종 약 9~10일 플레이 기록</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">4)</span>
+          <div>
+            <span class="cat">[데이터 분석]</span> 자료를 보고 분석 <a class="go" href="works/data.html">[링크]</a>
+            <p class="note">모바일인덱스 매출 순위 3개 시점 비교, 지금 해야 할 게임 고르기</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">5)</span>
+          <div>
+            <span class="cat">[게임 분석]</span>
+            <ul class="sub-list">
+              <li>트릭컬 리바이브 <a class="go" href="works/trickcal.html">[링크]</a></li>
+              <li>도깨비의 세계 <a class="go" href="works/dokkaebi.html">[링크]</a></li>
+              <li>승리의 여신: 니케 <a class="go" href="nikke-4th-report.html">[링크]</a></li>
+              <li>소드 X 스태프: 화산귀환 콜라보 <a class="go" href="works/hwasan.html">[링크]</a></li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="no">6)</span>
+          <div>
+            <span class="cat">[냠냠! 간식 대잔치 패키지]</span> 게임 기획서 <a class="go" href="works/plan.html">[링크]</a>
+            <p class="note">트릭컬 리바이브 확정형 꾸미기 인앱 상품 기획</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">7)</span>
+          <div>
+            <span class="cat">[시계공방의 잔향]</span> 간단한 게임 <a class="go" href="works/game.html">[링크]</a>
+            <p class="note">냄새의 흔적으로 범인을 찾는 웹 추리 게임, 바로 플레이 가능</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
   </main>
